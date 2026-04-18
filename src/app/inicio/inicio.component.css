@@ -1,0 +1,39 @@
+.carousel-inner img{ height: 400px;}
+
+.example-card {
+    width: 350px;
+    height: 400px;
+  }
+  
+  .example-header-image {
+    background-image: url('https://material.angular.dev/assets/img/examples/shiba1.jpg');
+    background-size: contain;
+    
+  }
+  
+
+  h2{ text-align: center;
+    
+}
+
+.mat-grid-list{height: auto;
+            
+}
+
+p{ text-align: center;
+    color: white;
+}
+h3{text-align: center;
+    color: white;
+
+}
+
+.mat-card-actions button{ display: flex;
+                    justify-content: center;
+                    text-align: center;
+}
+                    
+.centerbuton{ display: flex;
+    justify-content: center;
+    text-align: center;}
+

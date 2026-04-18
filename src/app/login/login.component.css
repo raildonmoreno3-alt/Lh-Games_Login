@@ -1,0 +1,16 @@
+h2{text-align: center;}
+
+.formulario{ width: 300px;
+            height: 300px;
+            border: 1px solid black;
+            border-radius: 20px;
+            display: inline-block;
+            position: relative;
+            left: 450px;
+            top: 50px;
+            text-align: center;
+}
+
+.espaço{height: 200px;}
+
+#clicklogin{top: 20px;}
